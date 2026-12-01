@@ -1,0 +1,5 @@
+skin_image_dataset/
+skin_image_dataset_split/
+__pycache__/
+.venv/
+venv/
